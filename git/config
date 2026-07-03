@@ -1,0 +1,8 @@
+[user]
+	email = anthonybinkley@outlook.com
+	name = Matter-Scatter
+[color "diff"]
+	new = blue
+	old = red
+[core]
+	editor = nano

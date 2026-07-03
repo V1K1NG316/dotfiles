@@ -1,0 +1,15 @@
+# secrets / credentials
+*.env
+.env
+*secret*
+*token*
+*key*
+*.pem
+
+# logs and cache
+*.log
+.cache/
+
+# OS/editor cruft
+.DS_Store
+*.swp
